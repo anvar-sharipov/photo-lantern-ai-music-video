@@ -65,16 +65,21 @@ Avoid: text, letters, logo, watermark, subtitles, helmet, gloves, extra people, 
 
 ---
 
-## Сцена 5 — сверху, перекрёсток
+## Сцена 5 — пустыня, яркий день (вместо перекрёстка)
+
+Идея: полный контраст с ночным неоновым городом — яркий солнечный день, тёплые цвета, открытое пространство. Герой в тёмных солнцезащитных очках, НЕ смотрит в камеру (смотрит на дорогу), вид сбоку.
+Референсы для кадра: `references/face.jpg` (лицо) + `frames/moto-start.png` (мотоцикл, куртка).
 
 **Кадр:**
 ```
-Vertical 9:16 cinematic aerial photo. Top-down drone view of a wet night city intersection glowing with blue and purple neon reflections, a single black sport motorcycle with its headlight on leaning into a sharp turn, the rider in a black leather jacket. Light trails from the headlight, rain on the asphalt. Cinematic, high detail, realistic photo.
+Vertical 9:16 cinematic photo. Bright sunny midday in a vast golden sand desert, clear deep blue sky without clouds, strong warm sunlight and hard shadows, heat haze shimmering over an empty straight asphalt road. Side profile view from a low camera at the roadside: an Asian man around 30 with short dark hair and light stubble (use the reference face), wearing dark black sunglasses, no helmet, rides a black sport motorcycle with gold front forks fast along the road from left to right, leaning slightly forward, looking ahead at the road, not at the camera. He wears a black leather biker jacket open over a black t-shirt, straight blue jeans and black boots, the jacket and his hair blown by the wind. A long trail of golden sand dust rises behind the rear wheel, sunlight glints on the motorcycle chrome and the sunglasses. Warm natural daylight colors, high detail, realistic photo.
+Avoid: night, neon, rain, text, letters, road signs, logo, watermark, cars, extra people, extra wheels, helmet, looking at the camera, deformed face.
 ```
 
-**Видео:**
+**Видео (Frames to Video, start = кадр выше):**
 ```
-Vertical 9:16 cinematic music video shot. Drone shot from above: the motorcycle leans into a fast turn at a neon-lit wet intersection, leaving a light trail. The drone follows it, then slowly rises higher revealing the glowing night city with rain. Smooth drone movement, realistic motion, no slow motion.
+Vertical 9:16 cinematic music video shot. Bright sunny midday in a vast golden sand desert, clear blue sky, hard sunlight, heat haze over an empty straight road. An Asian man around 30 with short dark hair and light stubble (same face as the start frame), wearing dark black sunglasses, no helmet, in a black leather biker jacket open over a black t-shirt, blue jeans and black boots, rides a black sport motorcycle with gold front forks fast along the road, eyes on the road ahead, never looking at the camera. Golden sand dust swirls behind the rear wheel, his jacket flutters in the wind, sunlight flashes on the sunglasses. The camera tracks alongside him at the same speed in side profile, then smoothly rises into a high drone shot that follows him from above and behind as he speeds away along the road through the endless dunes. He is the only person, no cars. Warm natural daylight, smooth camera movement, real-time speed, realistic motion.
+Avoid: night, neon, rain, text, letters, road signs, logo, watermark, subtitles, cars, extra people, extra wheels, deformed motorcycle, helmet, looking at the camera, slow motion, morphing.
 ```
 
 ---
