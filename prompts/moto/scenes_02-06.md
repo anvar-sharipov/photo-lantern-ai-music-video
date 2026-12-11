@@ -29,14 +29,23 @@ Vertical 9:16 cinematic music video shot. The camera tracks alongside the motorc
 
 ## Сцена 3 — тоннель со светом
 
+Статус: следующая к генерации (после clip_v4_moto = сцены 1–2).
+Референсы для кадра: `references/face.jpg` + `frames/moto-start.png` (тот же мотоцикл с золотой вилкой и та же куртка).
+Склейка: в клипе брать ~4–5 сек, лучший момент — пролёт мимо камеры, на нём резкий переход в сцену 4.
+
 **Кадр:**
 ```
-Vertical 9:16 cinematic photo. A long city tunnel at night with rows of bright blue and purple light strips on the walls and ceiling, wet road. Front view: an Asian man around 30 with short dark hair and light stubble (use the reference face) rides a black sport motorcycle with gold front forks straight toward the camera, headlight on, serious focused look. Black leather biker jacket, black t-shirt, blue jeans, black boots. Light streaks reflect on the motorcycle and the jacket. Cinematic, high detail, realistic photo.
+Vertical 9:16 cinematic photo. A long modern city tunnel at night, rows of bright blue and purple LED light strips running along the walls and ceiling toward a vanishing point, wet glossy road reflecting the lights. Front view, camera low at headlight height: an Asian man around 30 with short dark hair and light stubble, serious focused look straight into the camera (use the reference face), no helmet, rides a black sport motorcycle with gold front forks straight toward the camera, headlight on. He wears a black leather biker jacket with rain drops on it, black t-shirt, straight blue jeans, black boots. Blue and purple light streaks reflect on the motorcycle fairing and the leather jacket. Cinematic lighting, high detail, sharp face, realistic photo. No signs, no text anywhere.
 ```
 
-**Видео:**
+**Видео (Frames to Video, стартовый кадр = картинка выше):**
 ```
-Vertical 9:16 cinematic music video shot. The rider speeds through a long tunnel lined with blue and purple light strips. The camera moves backward in front of him, the lights rush past and flicker over his face and the motorcycle in rhythm. Then he accelerates and passes very close by the camera. Fast, energetic, realistic motion, no slow motion.
+Vertical 9:16 cinematic music video shot. Inside a long night tunnel lined with blue and purple LED light strips, an Asian man around 30 with short dark hair and light stubble (same face as the start frame), no helmet, in a black leather biker jacket, black t-shirt, blue jeans and black boots, rides a black sport motorcycle with gold front forks fast toward the camera. The camera moves backward in front of him at the same speed, keeping his serious face sharp and clearly visible while the light strips rush past and flicker over his face and the motorcycle in a fast rhythm. In the last two seconds he twists the throttle, the motorcycle surges forward and roars past very close to the camera, filling the frame with light streaks and motion blur. Fast, energetic, real-time speed, realistic motion, no slow motion.
+```
+
+**Negative:**
+```
+text, subtitles, watermark, logo, signs, letters, extra people, distorted hands, extra fingers, deformed face, deformed motorcycle, extra wheels, helmet, slow motion
 ```
 
 ---
