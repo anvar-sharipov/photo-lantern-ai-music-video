@@ -49,16 +49,19 @@ Avoid: text, letters, signs, subtitles, watermark, logo, helmet, extra people, e
 
 ## Сцена 4 — крупный план: руки и лицо
 
-**Кадр:**
+Кадр готов: `frames/scene-4.png` (правая рука на газу, вид сбоку-сзади, спидометр, золотая вилка).
+
+**End frame (ChatGPT, референсы: `references/face.jpg` + `frames/scene-4.png`) → `frames/scene-4-end.png`:**
 ```
-Vertical 9:16 cinematic close-up photo. Close-up of a man's hand in a black leather jacket sleeve gripping the throttle of a black sport motorcycle, rain drops on the handlebar and dashboard, glowing speedometer, blue and purple neon reflections, shallow depth of field. Cinematic, high detail, realistic photo.
+Vertical 9:16 cinematic close-up photo, same night rain scene and same lighting as the second reference image. Three-quarter front view close-up of the rider on a black sport motorcycle: an Asian man around 30 with short dark hair and light stubble (use the face from the first reference image exactly), bare head with no helmet, wet hair moving in the wind, serious intense look straight ahead past the camera. He wears a wet black leather biker jacket with a silver zipper over a black t-shirt. His right hand in the jacket sleeve is on the throttle at the bottom edge of the frame, the wet windscreen and mirror of the motorcycle partly visible in the foreground. Rain drops on his face and jacket, blue and purple neon reflections sliding across his face, neon city lights blurred into bokeh in the background. Shallow depth of field, cinematic lighting, high detail, sharp face, realistic photo.
+Avoid: text, letters, logo, watermark, helmet, gloves, extra people, extra fingers, deformed face.
 ```
 
-**Видео:**
+**Видео (Frames to Video: start = `frames/scene-4.png`, end = `frames/scene-4-end.png`):**
 ```
-Vertical 9:16 cinematic music video shot. Extreme close-up: the hand twists the throttle hard, the speedometer needle jumps up. The camera smoothly tilts up along the leather jacket to the rider's face: an Asian man around 30 with short dark hair and light stubble (use the reference face), serious look straight ahead, rain drops and neon lights reflect on his face, wind moves his hair. Shallow depth of field, cinematic lighting, realistic motion.
+Vertical 9:16 cinematic music video shot. Night, rain. Close-up from the side: a man's right hand in a wet black leather jacket sleeve grips the throttle of a black sport motorcycle and twists it hard, the blue speedometer needle jumps up, rain drops tremble on the handlebar and the mirror. Then the camera smoothly rises and arcs forward around the handlebar to the rider's face in a three-quarter front view: an Asian man around 30 with short dark hair and light stubble, bare head with no helmet, black leather biker jacket over a black t-shirt, serious intense look straight ahead, rain drops and blue and purple neon lights sliding across his face, wind moving his wet hair. The motorcycle is moving fast, neon lights blur in the background. He is the only person in the shot. Natural hand with five fingers. Shallow depth of field, cinematic lighting, real-time speed, one continuous smooth camera move, realistic motion.
+Avoid: text, letters, logo, watermark, subtitles, helmet, gloves, extra people, distorted hands, extra fingers, deformed face, slow motion, cut, morphing.
 ```
-(В эту сцену тоже загрузить `references/face.jpg` как референс.)
 
 ---
 
