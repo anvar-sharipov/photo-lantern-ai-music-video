@@ -8,7 +8,7 @@ A vertical (9:16) music video made entirely with generative AI: **ChatGPT** for 
 |:---:|:---:|
 | ![dance preview](docs/preview_dance.gif) | ![moto preview](docs/preview_moto.gif) |
 
-Full renders: [`renders/final/`](renders/final/) · Track: [`audio/photo-lantern.mp3`](audio/photo-lantern.mp3)
+**Latest version:** [`renders/final/clip_v12.mp4`](renders/final/clip_v12.mp4) (0:50 — moto intro + first chorus dance) · All renders: [`renders/final/`](renders/final/) · Track: [`audio/photo-lantern.mp3`](audio/photo-lantern.mp3)
 
 ## What this project shows
 

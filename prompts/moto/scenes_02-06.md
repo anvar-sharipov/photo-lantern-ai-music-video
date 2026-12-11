@@ -84,14 +84,20 @@ Avoid: night, neon, rain, text, letters, road signs, logo, watermark, subtitles,
 
 ---
 
-## Сцена 6 — остановка у студии (переход к танцу)
+## Сцена 6 — приезд к студии (переход к танцу)
+
+Связки: из пустыни (очки) → вечерний город после дождя → дверь студии → свет → танец (clip_v1).
+Референсы для кадра: `references/face.jpg` + `frames/scene-5.png` (очки, куртка, мотоцикл).
+Вывеску без надписи (правило: никакого текста в кадре) — просто фиолетовая неоновая полоса над дверью.
 
 **Кадр:**
 ```
-Vertical 9:16 cinematic photo. Night street in the rain in front of a dance studio entrance with a glowing purple neon sign "DANCE" above the door. An Asian man around 30 with short dark hair and light stubble (use the reference face) has just stopped a black sport motorcycle with gold front forks at the curb, sitting on it, looking at the door. Black leather biker jacket, black t-shirt, blue jeans, black boots. Wet asphalt with neon reflections, light haze. Cinematic, high detail, realistic photo.
+Vertical 9:16 cinematic photo. Evening in the city just after rain, wet asphalt reflecting blue and purple neon light. A black metal door of a dance studio in a dark brick wall, a glowing purple neon light strip above the door, warm light leaking through the gap under the door, light haze. At the curb in front of the door an Asian man around 30 with short dark hair and light stubble (use the reference face), wearing dark black sunglasses, no helmet, sits on a black sport motorcycle with gold front forks, the engine just stopped, one boot on the ground, looking at the studio door. He wears a black leather biker jacket over a black t-shirt, straight blue jeans and black boots. Three-quarter front view, camera at chest height, full body and the door in frame. Cinematic lighting, high detail, sharp face, realistic photo.
+Avoid: text, letters, signs with words, logo, watermark, extra people, extra wheels, helmet, deformed face, daylight.
 ```
 
-**Видео:**
+**Видео (Frames to Video, start = кадр выше):**
 ```
-Vertical 9:16 cinematic music video shot. The rider turns off the engine, the headlight goes out. He gets off the motorcycle, fixes his leather jacket, looks into the camera with a slight confident smile and walks to the dance studio door under the purple neon sign. He opens the door, bright light and haze pour out. The camera follows him from behind. Cinematic lighting, realistic motion.
+Vertical 9:16 cinematic music video shot. Evening city street after rain, wet asphalt with blue and purple neon reflections, a black metal dance studio door in a dark brick wall under a glowing purple neon light strip, light haze. An Asian man around 30 with short dark hair and light stubble (same face as the start frame), no helmet, in a black leather biker jacket, black t-shirt, blue jeans and black boots, sitting on a black sport motorcycle with gold front forks, turns off the headlight, takes off his dark sunglasses with one hand and looks straight into the camera with a serious confident look. He swings his leg over and gets off the motorcycle, walks to the studio door and pulls it open: bright white light, haze and colored neon flashes pour out of the doorway onto him. The camera follows him from behind at chest height as he steps into the light. He is the only person on the street. Cinematic lighting, smooth camera movement, real-time speed, realistic motion.
+Avoid: text, letters, signs with words, logo, watermark, subtitles, extra people, extra wheels, deformed motorcycle, helmet, distorted hands, extra fingers, deformed face, slow motion, morphing.
 ```
