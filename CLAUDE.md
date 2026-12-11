@@ -27,6 +27,10 @@
 
 ## Негативный промпт (добавлять всегда)
 `text, subtitles, watermark, logo, extra people, distorted hands, extra fingers, deformed face, standing still, stiff movements, slow motion, static pose`
+- Во Flow (Frames to Video / Ingredients) НЕТ отдельного поля для негативного промпта. Поэтому негатив вшивать в конец основного промпта:
+  1. позитивными формулировками того, что нужно (`real-time speed`, `exactly one rider`, `clean surfaces without any lettering`, `natural hands with five fingers`);
+  2. последней строкой: `Avoid: ...` со списком выше (+ специфичное для сцены, например `helmet, extra wheels`).
+- Отдельный блок **Negative** в файлах промптов не писать — всё внутри основного промпта.
 
 ## Файлы
 - `references/` — референсы персонажей (`face.jpg` — лицо героя, `hero_fullbody*.png`, `girl_*.png`).

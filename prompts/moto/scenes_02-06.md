@@ -3,7 +3,8 @@
 Общий порядок для каждой сцены:
 1. Сгенерировать **стартовый кадр** (картинка). Референсы: `references/face.jpg` (лицо) + `frames/moto-start.png` (тот же мотоцикл, куртка, стиль).
 2. **Frames to Video**: стартовый кадр → промпт видео (конечный кадр не обязателен).
-3. Негативный промпт для всех сцен:
+3. Во Flow нет поля для негатива — добавлять в конец промпта видео строкой `Avoid: ...` (список ниже). Для картинок в ChatGPT — так же, последней строкой.
+   Список для всех сцен:
 ```
 text, subtitles, watermark, logo, extra people, distorted hands, extra fingers, deformed face, deformed motorcycle, extra wheels, helmet
 ```
@@ -38,14 +39,10 @@ Vertical 9:16 cinematic music video shot. The camera tracks alongside the motorc
 Vertical 9:16 cinematic photo. A long modern city tunnel at night, rows of bright blue and purple LED light strips running along the walls and ceiling toward a vanishing point, wet glossy road reflecting the lights. Front view, camera low at headlight height: an Asian man around 30 with short dark hair and light stubble, serious focused look straight into the camera (use the reference face), no helmet, rides a black sport motorcycle with gold front forks straight toward the camera, headlight on. He wears a black leather biker jacket with rain drops on it, black t-shirt, straight blue jeans, black boots. Blue and purple light streaks reflect on the motorcycle fairing and the leather jacket. Cinematic lighting, high detail, sharp face, realistic photo. No signs, no text anywhere.
 ```
 
-**Видео (Frames to Video, стартовый кадр = картинка выше):**
+**Видео (Frames to Video, стартовый кадр = картинка выше; негатив уже внутри промпта — во Flow нет отдельного поля):**
 ```
-Vertical 9:16 cinematic music video shot. Inside a long night tunnel lined with blue and purple LED light strips, an Asian man around 30 with short dark hair and light stubble (same face as the start frame), no helmet, in a black leather biker jacket, black t-shirt, blue jeans and black boots, rides a black sport motorcycle with gold front forks fast toward the camera. The camera moves backward in front of him at the same speed, keeping his serious face sharp and clearly visible while the light strips rush past and flicker over his face and the motorcycle in a fast rhythm. In the last two seconds he twists the throttle, the motorcycle surges forward and roars past very close to the camera, filling the frame with light streaks and motion blur. Fast, energetic, real-time speed, realistic motion, no slow motion.
-```
-
-**Negative:**
-```
-text, subtitles, watermark, logo, signs, letters, extra people, distorted hands, extra fingers, deformed face, deformed motorcycle, extra wheels, helmet, slow motion
+Vertical 9:16 cinematic music video shot. Inside a long night tunnel lined with blue and purple LED light strips on clean bare walls, an Asian man around 30 with short dark hair and light stubble (same face as the start frame), bare head with no helmet, in a black leather biker jacket, black t-shirt, blue jeans and black boots, rides a black sport motorcycle with gold front forks and exactly two wheels fast toward the camera. He is the only person in the tunnel. The camera moves backward in front of him at the same speed, keeping his serious face sharp, natural and clearly visible while the light strips rush past and flicker over his face and the motorcycle in a fast rhythm. His hands grip the handlebars naturally. In the last two seconds he twists the throttle, the motorcycle surges forward and roars past very close to the camera, filling the frame with light streaks and motion blur. Fast, energetic, real-time speed, realistic motion.
+Avoid: text, letters, signs, subtitles, watermark, logo, helmet, extra people, extra wheels, deformed motorcycle, distorted hands, extra fingers, deformed face, slow motion.
 ```
 
 ---
