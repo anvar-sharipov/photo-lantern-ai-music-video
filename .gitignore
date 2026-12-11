@@ -1,0 +1,18 @@
+# Audio: only the main track is published
+audio/*
+!audio/photo-lantern.mp3
+
+# Old versions and raw / intermediate renders (large, kept locally)
+archive/
+renders/raw/
+renders/edits/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code local settings
+.claude/settings.local.json
