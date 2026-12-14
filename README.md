@@ -2,7 +2,7 @@
 
 **Artist:** Maksat Garaýew · **Song:** Kimdir · **Video, AI production & editing:** Anvar Sharipov
 
-A vertical (9:16) music video made entirely with generative AI: **ChatGPT** for keyframe images, **Google Flow (Veo)** for video, and **Claude Code** as the project architect and editor (prompt system, pipeline, ffmpeg montage). The full 3:29 track is built from 8‑second generated segments following the artist's own scenario: karate on the seashore, night‑city and desert motorcycle rides with an eagle, snowy mountains, an Indian‑style dance, a black Arabian horse through four seasons, and a night concert.
+A vertical (9:16) music video made entirely with generative AI: **ChatGPT** for keyframe images, **Google Flow (Veo)** for video, and **Claude Code** as the project architect and editor (prompt system, pipeline, ffmpeg montage). The full 3:29 track is built from short generated segments around one idea — "one day from dawn to the party": a sunrise sport montage, daytime motorcycle rides through the city, desert, mountains and seaside, a sunset, neon night rides, and dances with two girls at a party.
 
 **Status:** the full clip is in production — see the scenario in [`prompts/scenario.md`](prompts/scenario.md).
 
