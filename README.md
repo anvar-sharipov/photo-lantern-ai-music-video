@@ -1,47 +1,44 @@
-# AI Music Video — "Photo Lantern"
+# AI Music Video — "Kimdir"
 
-**Artist:** Garayev Mekan
+**Artist:** Maksat Garaýew · **Song:** Kimdir · **Video, AI production & editing:** Anvar Sharipov
 
-A vertical (9:16) music video made entirely with generative AI: **ChatGPT** for keyframe images, **Google Flow (Veo)** for video, and **Claude Code** as the project architect and editor (prompt system, pipeline, ffmpeg montage). The clip is assembled from 8‑second generated segments with one consistent main character, two backing dancers and a tecktonik / electro‑dance choreography, plus a night‑city motorcycle sequence.
+A vertical (9:16) music video made entirely with generative AI: **ChatGPT** for keyframe images, **Google Flow (Veo)** for video, and **Claude Code** as the project architect and editor (prompt system, pipeline, ffmpeg montage). The full 3:29 track is built from 8‑second generated segments following the artist's own scenario: karate on the seashore, night‑city and desert motorcycle rides with an eagle, snowy mountains, an Indian‑style dance, a black Arabian horse through four seasons, and a night concert.
 
-| Dance (tecktonik) | Motorcycle scene |
+**Status:** the full clip is in production — see the scenario in [`prompts/scenario.md`](prompts/scenario.md).
+
+| Warm‑up: dance | Warm‑up: motorcycle |
 |:---:|:---:|
 | ![dance preview](docs/preview_dance.gif) | ![moto preview](docs/preview_moto.gif) |
 
-**Latest version:** [`renders/final/clip_v12.mp4`](renders/final/clip_v12.mp4) (0:50 — moto intro + first chorus dance) · All renders: [`renders/final/`](renders/final/) · Track: [`audio/photo-lantern.mp3`](audio/photo-lantern.mp3)
+Warm‑up renders (v1–v12, a test run before the real scenario): [`renders/final/`](renders/final/) · Track: [`audio/photo-lantern.mp3`](audio/photo-lantern.mp3)
 
 ## What this project shows
 
-- **Character consistency across generations.** The model has no memory between segments, so every prompt carries the full character "bible": face reference, age, hair, outfit, position in frame. The same face reference (`references/face.jpg`) is attached to every generation.
-- **Continuity between 8‑second segments.** Each new segment starts from the last frame of the previous one (Extend / Frames to Video), so cuts are seamless.
-- **Choreography by timestamp.** Dance prompts describe a new move for every second (`0-1s`, `1-2s`, ...) to avoid the typical AI‑video failure modes: slow motion, idle poses, arms glued to the body.
-- **Keyframe pipeline for the motorcycle scenes.** Start / end frames are generated as images first, then interpolated with Frames to Video.
-- **A shared negative prompt** against text, watermarks, extra people, broken hands and static poses.
+- **Character consistency across generations.** The model has no memory between segments, so every prompt carries the full character "bible": face reference, age, hair, outfit, location. The same face reference (`references/face.jpg`) is used for every keyframe.
+- **Continuity between 8‑second segments.** Each new shot inside a scene starts from the last frame of the previous one (Frames to Video), so cuts are seamless.
+- **Editing to the beat.** Short 1–3 s shots cut on the beat (~83 BPM), whip transitions and flashes on strong beats, real‑time motion (no slow motion).
+- **Keyframe pipeline.** Start / end frames are generated as images first, then animated with Frames to Video.
+- **Inline negative prompts** (Flow has no negative field) against text, watermarks, extra people, broken hands and static poses.
 
 ## Pipeline
 
 ```
-character refs ──► keyframe images ──► Flow (Veo) 8s segments ──► last frame ──► next segment
+scenario ──► keyframe images (ChatGPT) ──► Flow (Veo) 8s segments ──► last frame ──► next segment
                                                     │
                                                     ▼
-                                  ffmpeg: trim ► concat ► 1080x1920 ► + audio
+                                  ffmpeg: trim ► concat ► 1080x1920 ► + audio ► title card
 ```
-
-1. Write the segment prompt in `prompts/` (full character description + per‑second choreography + negative prompt).
-2. Generate in Google Flow with `references/face.jpg` as an ingredient.
-3. Pick the best take, extract its last frame: `scripts/last_frame.sh`.
-4. Generate the next segment from that frame.
-5. Trim and join segments, put the track on top: `scripts/trim.sh`, `scripts/concat.sh`.
 
 ## Repository layout
 
 ```
 prompts/
-  dance/        dance segment prompts (segments_01-02.md, ...)
-  moto/         motorcycle scene prompts (scene_01.md, scenes_02-06.md)
-references/     character references: hero face & full body, two dancers
-audio/          the track "Photo Lantern"
-frames/         start / end / last frames used for Frames to Video and Extend
+  scenario.md   the artist's scenario mapped to the track timeline
+  scenes/       prompts for each scene of the clip
+  warmup/       prompts from the warm-up test run
+references/     character references
+audio/          the track
+frames/         start / end / last frames used for Frames to Video
 renders/final/  finished versions of the clip
 scripts/        ffmpeg helpers (last frame, trim, concat, preview GIF)
 docs/           README previews
@@ -59,6 +56,9 @@ Not in the repo (kept locally, see `.gitignore`): raw Flow generations, intermed
 | Claude Code | project architecture, prompt system, editing via ffmpeg |
 | ffmpeg | trimming, joining, encoding to 1080x1920 |
 
-## Notes
+## Credits
 
-The track "Photo Lantern" and the main character's face belong to the artist **Garayev Mekan**, who gave permission to use both in this video and to share them publicly. All other people in the video are AI‑generated.
+- **Artist / song / scenario:** Maksat Garaýew — "Kimdir"
+- **Video, AI production & editing:** Anvar Sharipov — +993 61 30 43 56
+
+The track "Kimdir" and the main character's face belong to the artist **Maksat Garaýew**, who gave permission to use both in this video and to share them publicly. All other people in the video are AI‑generated.
