@@ -4,7 +4,9 @@
 
 A vertical (9:16) music video made entirely with generative AI: **ChatGPT** for keyframe images, **Google Flow (Veo)** for video, and **Claude Code** as the project architect and editor (prompt system, pipeline, ffmpeg montage). The full 3:29 track is built from short generated segments around one idea — "one day from dawn to the party": a sunrise sport montage, daytime motorcycle rides through the city, desert, mountains and seaside, a sunset, neon night rides, and dances with two girls at a party.
 
-**Status:** the full clip is in production — see the scenario in [`prompts/scenario.md`](prompts/scenario.md).
+**Status:** the full clip is in production — see the scenario in [`prompts/scenario.md`](prompts/scenario.md). The first 1:03 without ads: [`renders/clean/`](renders/clean/).
+
+**MG5 drink ad (separate videos):** [1:11 version](renders/ad_mg5/ad_mg5_long_v12_web.mp4) with ten different spots over the clip (Alabai, treasure of Nisa, dragon, meteor, Akhal-Teke horse, ocean, Darvaza, city lights, New Year fireworks, transformer) and a [19 s version](renders/ad_mg5/ad_mg5_final_v5.mp4).
 
 | Warm‑up: dance | Warm‑up: motorcycle |
 |:---:|:---:|
@@ -40,6 +42,8 @@ references/     character references
 audio/          the track
 frames/         start / end / last frames used for Frames to Video
 renders/final/  finished versions of the clip
+renders/clean/  the current clip without ads
+renders/ad_mg5/ finished versions of the MG5 ad
 scripts/        ffmpeg helpers (last frame, trim, concat, preview GIF)
 docs/           README previews
 CLAUDE.md       project brief: characters, style, rules for every prompt

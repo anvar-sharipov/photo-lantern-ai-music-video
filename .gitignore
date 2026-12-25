@@ -16,3 +16,11 @@ desktop.ini
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# MG5 ad: only the finished versions are published
+renders/ad_mg5/*
+!renders/ad_mg5/ad_mg5_final_v5.mp4
+!renders/ad_mg5/ad_mg5_long_v12_web.mp4
+
+# Python cache
+__pycache__/
