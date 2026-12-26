@@ -4,7 +4,7 @@
 
 A vertical (9:16) music video made entirely with generative AI: **ChatGPT** for keyframe images, **Google Flow (Veo)** for video, and **Claude Code** as the project architect and editor (prompt system, pipeline, ffmpeg montage). The full 3:29 track is built from short generated segments around one idea — "one day from dawn to the party": a sunrise sport montage, daytime motorcycle rides through the city, desert, mountains and seaside, a sunset, neon night rides, and dances with two girls at a party.
 
-**Status:** the full clip is in production — see the scenario in [`prompts/scenario.md`](prompts/scenario.md). The first 1:03 without ads: [`renders/clean/`](renders/clean/).
+**Status:** the full clip is in production — see the scenario in [`prompts/scenario.md`](prompts/scenario.md). Finished so far, **1:49 of 3:29**: [watch the clip](renders/clean/kimdir_0000-0149_NO_ADS_web.mp4).
 
 **MG5 drink ad (separate videos):** [1:11 version](renders/ad_mg5/ad_mg5_long_v12_web.mp4) with ten different spots over the clip (Alabai, treasure of Nisa, dragon, meteor, Akhal-Teke horse, ocean, Darvaza, city lights, New Year fireworks, transformer) and a [19 s version](renders/ad_mg5/ad_mg5_final_v5.mp4).
 

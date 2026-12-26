@@ -22,5 +22,14 @@ renders/ad_mg5/*
 !renders/ad_mg5/ad_mg5_final_v5.mp4
 !renders/ad_mg5/ad_mg5_long_v12_web.mp4
 
+# Clean clip: only the first part and the light copy of the latest version are published
+renders/clean/*
+!renders/clean/kimdir_0000-0103_NO_ADS.mp4
+!renders/clean/*_web.mp4
+
+# Rejected frames
+frames/**/*_unused.png
+frames/**/*_old.png
+
 # Python cache
 __pycache__/
